@@ -1,5 +1,7 @@
 # Document Q&A (RAG)
 
+**Live demo:** https://goutham-rag.streamlit.app/
+
 Ask questions about a PDF and get answers with page citations.
 
 **Stack:** Python, ChromaDB, BGE embeddings, Streamlit, FreeLLMAPI
